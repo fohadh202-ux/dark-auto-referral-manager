@@ -16,9 +16,9 @@ from telegram.ext import (
     ContextTypes
 )
 
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
-DB_NAME = "referral.db"
+BOT_TOKEN = os.getenv("9215178326:AAFHxA_sN2SKCtoV1llkP9Vcb3_e08sVWrs")
+ADMIN_ID = int(os.getenv("9278865521", "0"))
+DB_NAME = "@DARK_KING6T9"
 
 logging.basicConfig(level=logging.INFO)
 
